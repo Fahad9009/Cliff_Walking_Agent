@@ -18,8 +18,8 @@ Modular code structure for easy extension
 
 Clone the repository and install dependencies:
 
-git clone https://github.com/your-username/cliffwalking-agent.git
-cd cliffwalking-agent
+git clone https://github.com/Fahad9009/Cliff_Walking_Agent.git
+cd Cliff_Walking_Agent
 pip install -r requirements.txt
 
 
@@ -32,8 +32,8 @@ Q-learning converges to the optimal path but risks falling off the cliff during 
 📂 Project Structure
 
 cliffwalking-agent/
-│── train_sarsa.py
-│── train_qlearning.py
+│── SARSA.py
+│── Q_learning.py
 │── requirements.txt
 │── README.md
 │── .gitignore
